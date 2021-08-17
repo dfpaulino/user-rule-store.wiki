@@ -5,7 +5,7 @@ Welcome to the user-rule-store wiki!
 ## Save
 
 ## FindBy
-allows to query rules based on the following parameters with respective priority
+Allows to query rules based on the following parameters with respective priority
 1. id
 1. ruleId | user
 1. ruleName | user
@@ -23,6 +23,7 @@ based on a query extracted from the request. The query has the same search crite
 
 ## Delete
 Delete entries based on query extracted from the request body. The query has the same search criteria as FindBy
+ideally we should delete based on Id or Query parameters - TBD
 
 ## DTO
 
