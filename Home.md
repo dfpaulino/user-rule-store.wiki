@@ -46,6 +46,7 @@ The query parametes are URI encoded as Request Parameters
 **METHOD:** GET
 
 ** Query parameters:** eg:&user=joe&ruleName=rule_1
+
 ** Response BODY:**
 
     [
@@ -84,6 +85,7 @@ based on a query extracted from the request (see DTO). The query has the same se
         "expireAt": "2021-08-17T12:30:00"    <- muable
         "state": ACK                         <- mutable
     }
+
 The body can ommit the Id and have other search criteria such as (ruleName and user) or (ruleId and user)
 
 **Response BODY:**
