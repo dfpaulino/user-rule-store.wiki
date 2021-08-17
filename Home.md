@@ -1,6 +1,7 @@
 Welcome to the user-rule-store wiki!
 
 # API:
+The following secction will describe the API's available with live samples request/response. The bodies are represented by DTO (see DTO section)
 
 ## Save
 
@@ -13,13 +14,14 @@ Allows to query rules based on the following parameters with respective priority
 
 The query parametes are URI encoded as Request Parameters
 ## GetAll
+Get All stored Rules. No query is applied
 
 ## Update
 Allows to update the following parameters
 * ExpiryAt
 * State (TODO)
 
-based on a query extracted from the request. The query has the same search criteria as FindBy
+based on a query extracted from the request (see DTO). The query has the same search criteria as FindBy
 
 ## Delete
 Delete entries based on query extracted from the request body. The query has the same search criteria as FindBy
