@@ -6,6 +6,32 @@ The bodies are represented by DTO (see DTO section)
 
 ## Save
 
+**URI:** /rule 
+
+**METHOD:** POST
+
+**Request BODY:** 
+
+    {
+        "ruleId": "20982",
+        "user": "Joe123"
+        "ruleName": "rule_1",
+        "expireAt": "2021-08-17T12:30:00" 
+        "state": CREATED
+    }
+
+**Response BODY:**
+
+    {
+        "id": "f09338f7788"
+        "ruleId": "20982",
+        "user": "Joe123"
+        "ruleName": "rule_1",
+        "createdAt":"2021-08-17T10:30:00"
+        "expireAt": "2021-08-17T12:30:00" 
+        "state": CREATED
+    }
+
 ## FindBy
 Allows to query rules based on the following parameters with respective priority
 1. id
@@ -14,8 +40,31 @@ Allows to query rules based on the following parameters with respective priority
 1. user
 
 The query parametes are URI encoded as Request Parameters
+
+**URI:** /rules
+
+**METHOD:** GET
+
+** Query parameters:** eg:&user=joe&ruleName=rule_1
+** Response BODY:**
+
+    [
+        {
+            "ruleId": "20982",
+            "user": "Joe123"
+            "ruleName": "rule_1",
+            "expireAt": "2021-08-17T12:30:00" 
+            "state": CREATED
+        }
+    ]
+
 ## GetAll
 Get All stored Rules. No query is applied
+
+**URI:**
+**METHOD:**
+** Request BODY:**
+** Response BODY:**
 
 ## Update
 Allows to update the following parameters
@@ -24,11 +73,43 @@ Allows to update the following parameters
 
 based on a query extracted from the request (see DTO). The query has the same search criteria as FindBy
 
+**URI:** /rule 
+
+**METHOD:** PUT
+
+**Request BODY:** 
+
+    {
+        "id": "f09338f7788"                  <- search by Id 
+        "expireAt": "2021-08-17T12:30:00"    <- muable
+        "state": ACK                         <- mutable
+    }
+The body can ommit the Id and have other search criteria such as (ruleName and user) or (ruleId and user)
+
+**Response BODY:**
+
+    {
+        "id": "f09338f7788"
+        "ruleId": "20982",
+        "user": "Joe123"
+        "ruleName": "rule_1",
+        "createdAt":"2021-08-17T10:30:00"
+        "expireAt": "2021-08-17T12:30:00" 
+        "state": CREATED
+    }
+
 ## Delete
 Delete entries based on query extracted from the request body. The query has the same search criteria as FindBy
 ideally we should delete based on Id or Query parameters - TBD
 
-## DTO
+**URI:**
+**METHOD:**
+** Request BODY:**
+** Response BODY:**
+***
+
+
+# DTO
 
     {
         "id": unique Identifier by MongoDb - Generated,
