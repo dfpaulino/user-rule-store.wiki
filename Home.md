@@ -82,7 +82,7 @@ based on a query extracted from the request (see DTO). The query has the same se
 
     {
         "id": "f09338f7788"                  <- search by Id 
-        "expireAt": "2021-08-17T12:30:00"    <- muable
+        "expireAt": "2022-08-17T12:30:00"    <- muable
         "state": ACK                         <- mutable
     }
 
@@ -96,8 +96,8 @@ The body can ommit the Id and have other search criteria such as (ruleName and u
         "user": "Joe123"
         "ruleName": "rule_1",
         "createdAt":"2021-08-17T10:30:00"
-        "expireAt": "2021-08-17T12:30:00" 
-        "state": CREATED
+        "expireAt": "2022-08-17T12:30:00" 
+        "state": ACK
     }
 
 ## Delete
