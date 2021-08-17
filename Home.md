@@ -37,14 +37,14 @@ ideally we should delete based on Id or Query parameters - TBD
         "state": Rule State
     }
 
-|  tag | type  |  default |  mandatory |  format |
-|---|---|---|---|---|
-|  id |  String | generated  |  on response |   |
-|  ruleId |  String |  Provided |   |   |
-|  ruleName |  String |  Provided |   |   |
-|  user |  String |  Provided |  yes |   |
-|  expiredAt |  String : |  Provided |  no |  YYYY-MM-DDTHH:mm:ss |
-|  state |  String |  Provided |  no | see Rule States  |
+|  tag | type  |  default |  mandatory |  format |Mutable|
+|------|-------|----------|------------|---------|-------|
+|  id |  String | generated  |  on response |   |no|
+|  ruleId |  String |  Provided |   |   |no|
+|  ruleName |  String |  Provided |   |   |no|
+|  user |  String |  Provided |  yes |   |no|
+|  expiredAt |  String : |  Provided |  no |  YYYY-MM-DDTHH:mm:ss |yes|
+|  state |  String |  Provided |  no | see Rule States  |yes|
 
 
 ### Rule states
