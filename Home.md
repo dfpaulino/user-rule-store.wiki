@@ -1,7 +1,8 @@
 Welcome to the user-rule-store wiki!
 
 # API:
-The following secction will describe the API's available with live samples request/response. The bodies are represented by DTO (see DTO section)
+The following secction will describe the API's available with live samples request/response. 
+The bodies are represented by DTO (see DTO section)
 
 ## Save
 
